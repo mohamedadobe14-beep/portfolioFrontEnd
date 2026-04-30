@@ -1,0 +1,33 @@
+ <section class="page-hero">
+    <div class="page-hero__inner">
+      <span class="page-hero__tag mono">Portfolio</span>
+      <h1 class="page-hero__title">My<br/><em>Projects</em></h1>
+      <p class="page-hero__sub">A curated collection of work that challenges, inspires, and solves real problems.</p>
+    </div>
+  </section>
+
+
+
+  <!-- PROJECTS GRID -->
+  <section class="projects-grid-section">
+    <div class="projects-grid">
+      @for (project of projects; track project) {
+        <article class="pcard" data-cat="web">
+        <div class="pcard__img">
+          <img [src]="'http://localhost:3000/imgs/' + project.imageURL" [alt]="project.title"/>
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">{{project.title}}</h3>
+          <p class="pcard__desc">{{project.description}}</p>
+          <div class="pcard__tags">
+            @for (tech of project.tech; track tech) {
+              <span>{{tech}}</span>
+            }
+          </div>
+        </div>
+      </article>
+      }
+
+
+
+

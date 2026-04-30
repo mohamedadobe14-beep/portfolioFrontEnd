@@ -1,0 +1,54 @@
+ <section class="page-hero">
+    <div class="page-hero__inner">
+      <span class="page-hero__tag mono"></span>
+      <h1 class="page-hero__title">Let's<br/><em>Talk</em></h1>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-section__inner">
+
+      <!-- INFO -->
+      <div class="contact-info">
+        <h2 class="contact-info__title">Have a project?<br/>Let's make it happen.</h2>
+        <p class="contact-info__sub">Whether you're starting a new venture, scaling an existing product, or just exploring possibilities — I'd love to hear from you.</p>
+        <div class="contact-info__items">
+          <div class="contact-info__item">
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <div class="form-success" id="formSuccess">
+            <div class="form-success__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+          </div>
+          <div class="form-body" id="formBody">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label mono" for="fname">Name</label>
+                <input type="text" id="fname" name="name" class="form-input" placeholder="John Doe" required/>
+              </div>
+              <div class="form-group">
+                <label class="form-label mono" for="femail">Email</label>
+                <input type="email" id="femail" name="email" class="form-input" placeholder="john@example.com" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label mono" for="fmessage">Message</label>
+              <textarea id="fmessage" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>

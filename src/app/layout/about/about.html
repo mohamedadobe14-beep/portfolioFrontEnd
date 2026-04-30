@@ -1,0 +1,40 @@
+ <section class="page-hero">
+    <div class="page-hero__inner">
+      <span class="page-hero__tag mono">Who I Am</span>
+      <h1 class="page-hero__title">About<br/><em>Me</em></h1>
+    </div>
+  </section>
+
+  <!-- BIO SECTION -->
+  <section class="bio">
+    <div class="bio__inner">
+
+
+      <div class="bio__text">
+        <h2 class="bio__name">Full-Stack Developer</h2>
+        <p class="bio__para">
+         {{aboutData.bio}}
+        </p>
+        <div class="bio__meta">
+          <h3>skills</h3>
+          <div>
+          @for (skill of aboutData.skills; track skill) {
+            <div>{{skill}}</div>
+          }
+          </div>
+        </div>
+               <div class="bio__socials">
+          <span class="bio__socials-label mono">Find me on</span>
+          <div class="bio__socials-list">
+            <a [href]="aboutData.socials?.github" class="social-link" *ngIf="aboutData.socials?.github">Github</a>
+            <a [href]="aboutData.socials?.linkedin" class="social-link" *ngIf="aboutData.socials?.linkedin">linkedIn</a>
+            <a [href]="aboutData.socials?.facebook" class="social-link" *ngIf="aboutData.socials?.facebook">facebook</a>
+
+
+          </div>
+
+      </div>
+
+      </div>
+    </div>
+  </section>

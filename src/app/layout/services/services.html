@@ -1,0 +1,72 @@
+  <section class="page-hero">
+    <div class="page-hero__inner">
+      <span class="page-hero__tag mono">What I Offer</span>
+      <h1 class="page-hero__title">Services<br/><em>&amp; Pricing</em></h1>
+      <p class="page-hero__sub">Focused, high-quality services tailored to elevate your digital presence.</p>
+    </div>
+  </section>
+
+  <!-- MAIN SERVICES -->
+  <section class="services-list">
+    <div class="services-list__inner">
+      @for (service of services; track service) {
+        <div class="svc-card">
+        <div class="svc-card__header">
+
+          <div class="svc-card__num mono">{{$index + 1}}</div>
+        </div>
+        <h3 class="svc-card__title">{{service.name}}</h3>
+        <p class="svc-card__desc">{{service.description}}</p>
+
+      </div>
+      }
+
+
+
+
+
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="process__inner">
+      <div class="section-header">
+        <span class="section-tag mono">How It Works</span>
+        <h2 class="section-title">My Process</h2>
+      </div>
+      <div class="process__steps">
+        <div class="process__step">
+          <span class="process__step-num mono">01</span>
+          <h4 class="process__step-title">Discovery</h4>
+          <p class="process__step-desc">We begin with a deep dive into your goals, users, and constraints.</p>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <span class="process__step-num mono">02</span>
+          <h4 class="process__step-title">Design</h4>
+          <p class="process__step-desc">Wireframes, prototypes, and visual design — all refined with your feedback.</p>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <span class="process__step-num mono">03</span>
+          <h4 class="process__step-title">Build</h4>
+          <p class="process__step-desc">Clean, tested code built with modern tools and best practices.</p>
+        </div>
+        <div class="process__connector"></div>
+        <div class="process__step">
+          <span class="process__step-num mono">04</span>
+          <h4 class="process__step-title">Launch</h4>
+          <p class="process__step-desc">Deployment, handover documentation, and ongoing support available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="cta-banner__inner">
+      <h2 class="cta-banner__title">Ready to start your project?</h2>
+      <p class="cta-banner__sub">Tell me about your vision — I'll help make it real.</p>
+      <a routerLink="../contact" class="btn btn--primary btn--lg">Work With Me</a>
+    </div>
+  </section>

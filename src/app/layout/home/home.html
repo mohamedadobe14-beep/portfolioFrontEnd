@@ -1,0 +1,32 @@
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__grain"></div>
+      <div class="hero__glow"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Available for work</p>
+      <h1 class="hero__title">
+          {{homeData.name.split(' ')[0]}}<br/>{{homeData.name.split(' ')[1]}}
+      </h1>
+      <p class="hero__sub">
+          {{homeData.title}}
+      </p>
+      <div class="hero__cta">
+        <a routerLink="projects" class="btn btn--primary">View My Work</a>
+        <a routerLink="contact" class="btn btn--ghost">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero__portrait">
+      <div class="hero__portrait-frame">
+        <img [src]="'http://localhost:3000/imgs/' + homeData.imgURL" alt="Alex Morgan"/>
+        <div class="hero__portrait-border"></div>
+      </div>
+      <div class="hero__portrait-tag">
+        <span class="mono">05+ years exp.</span>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
